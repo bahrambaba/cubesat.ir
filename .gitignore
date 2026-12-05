@@ -1,0 +1,10 @@
+# This repo contains only the demo site.
+# Ignore everything else in the shared workspace.
+*
+!index.html
+!README.md
+!.gitignore
+!assets/
+!assets/**
+!downloads/
+!downloads/**
