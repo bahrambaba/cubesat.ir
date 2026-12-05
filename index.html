@@ -116,6 +116,19 @@
   .price span{font-size:11px;font-weight:400;color:var(--dim)}
   .p-body .btn{width:100%;justify-content:center;font-size:13px;padding:9px}
 
+  /* learning center */
+  .library{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .doc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:22px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+  .doc:hover{border-color:rgba(53,224,255,.45);transform:translateY(-2px)}
+  .doc-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .fmt,.free{font-size:10.5px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--dim)}
+  .free{color:var(--cyan);border-color:rgba(53,224,255,.35);background:rgba(53,224,255,.07)}
+  .doc h3{font-size:15px;margin:0;line-height:1.6}
+  .doc p{margin:0;font-size:13px;color:var(--dim)}
+  .doc-meta{display:flex;gap:12px;font-size:11px;color:#6f7f9c;flex-wrap:wrap}
+  .doc .btn{margin-top:auto;justify-content:center;font-size:13px;padding:9px}
+
   /* services */
   .services{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
   .svc{border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;overflow:hidden}
@@ -143,6 +156,7 @@
     .hero-grid,.services{grid-template-columns:1fr}
     .cats{grid-template-columns:repeat(2,1fr)}
     .grid-products{grid-template-columns:repeat(2,1fr)}
+    .library{grid-template-columns:1fr 1fr}
     .hero-media{max-width:460px;margin:8px auto 0}
     .nav ul{display:none}
     .burger{display:block}
@@ -155,6 +169,7 @@
     .cats{grid-template-columns:1fr}
     .cat.wide{grid-column:auto}
     .grid-products{grid-template-columns:1fr}
+    .library{grid-template-columns:1fr}
     .hero{padding-top:46px}
     .hero-stats{gap:22px}
     .band{padding:26px}
@@ -171,7 +186,8 @@
     </a>
     <ul id="menu">
       <li><a href="#products">محصولات</a></li>
-      <li><a href="#services">مشاوره و آموزش</a></li>
+      <li><a href="#library">مرکز آموزش</a></li>
+      <li><a href="#services">مشاوره</a></li>
       <li><a href="#contact">تماس</a></li>
     </ul>
     <span class="spacer"></span>
@@ -367,6 +383,46 @@
     </div>
   </section>
 
+  <!-- LIBRARY -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">LEARNING CENTER</span>
+          <h2>مرکز آموزش</h2>
+          <p>کتاب‌ها، راهنماها و فایل‌های آموزشی رایگان برای طراحی و ساخت کیوبست.</p>
+        </div>
+      </div>
+      <div class="library">
+
+        <article class="doc">
+          <div class="doc-top"><span class="fmt">راهنما</span><span class="free">رایگان</span></div>
+          <h3>چک‌لیست طراحی کیوبست ۱U</h3>
+          <p>از نیازمندی تا تست: جدول جرم، توان، مخابرات و کنترل وضعیت.</p>
+          <div class="doc-meta"><span>Markdown</span><span>مقدماتی</span></div>
+          <a class="btn" href="downloads/cubesat-1u-design-checklist.md" download>دانلود</a>
+        </article>
+
+        <article class="doc">
+          <div class="doc-top"><span class="fmt">راهنما</span><span class="free">رایگان</span></div>
+          <h3>بودجه توان و انرژی</h3>
+          <p>محاسبه مصرف، تولید پنل، ظرفیت باتری و حاشیه ایمنی.</p>
+          <div class="doc-meta"><span>Markdown</span><span>مقدماتی</span></div>
+          <a class="btn" href="downloads/power-budget-guide.md" download>دانلود</a>
+        </article>
+
+        <article class="doc">
+          <div class="doc-top"><span class="fmt">راهنما</span><span class="free">رایگان</span></div>
+          <h3>تحلیل لینک مخابراتی</h3>
+          <p>معادله Link Budget، مقادیر نمونه UHF و نکات طراحی.</p>
+          <div class="doc-meta"><span>Markdown</span><span>مقدماتی</span></div>
+          <a class="btn" href="downloads/link-budget-guide.md" download>دانلود</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- SERVICES -->
   <section id="services">
     <div class="wrap">
@@ -430,6 +486,7 @@
         </div>
         <div>
           <a href="#products">محصولات</a> ·
+          <a href="#library">مرکز آموزش</a> ·
           <a href="#services">مشاوره و آموزش</a>
         </div>
         <div class="mono">hello@cubesat.ir</div>
